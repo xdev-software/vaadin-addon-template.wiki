@@ -107,7 +107,7 @@ Change the Repository Details/About
 
 
 ## Keeping up to date with the template
-Once in a week a GitHub action is executed that tries to sync the changes from the ``addon-template``.
+Once in a week a GitHub action is executed that tries to sync the changes from the template.
 
 If changes are found a PR is created.
 
