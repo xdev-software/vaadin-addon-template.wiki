@@ -40,7 +40,7 @@ Some settings may require a public repository
 * Enable "Dependabot security updates"
 * Enable "Secret scanning"
 
-### Secrets
+### Secrets (Actions)
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
 * Required for releasing to Maven Central
