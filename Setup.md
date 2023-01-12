@@ -59,16 +59,16 @@ Some settings may require a public repository
   * Component Icon: Our company logo
   * Summary: Name of the component
   * Description: Description of the component - should look like this:
-  ```
-  <Short component description in one sentence>
-
-  [More infos are available on GitHub](https://github.com/xdev-software/vaadin-chip-combobox)
-
-  ⚠️ Currently no Maven downloads via Vaadin Directory are possible due to [#31](https://github.com/xdev-software/vaadin-chip-combobox/issues/31)<br>
-Please use [Maven Central](https://mvnrepository.com/artifact/com.xdev-software/<TODO>) directly.
-
-  If you found a bug, want to suggest an improvement or have a question please open an issue at GitHub.
-  ```
+    ```
+    <Short component description in one sentence>
+    
+    [More infos are available on GitHub](https://github.com/xdev-software/vaadin-chip-combobox)
+    
+    ⚠️ Currently no Maven downloads via Vaadin Directory are possible due to [#31](https://github.com/xdev-software/vaadin-chip-combobox/issues/31)<br>
+    Please use [Maven Central](https://mvnrepository.com/artifact/com.xdev-software/<TODO>) directly.
+    
+    If you found a bug, want to suggest an improvement or have a question please open an issue at GitHub.
+    ```
   * Add matching categories
 * Samples
   * Add some screenshots how the component looks like (you might reuse the images in ``assets``)
