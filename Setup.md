@@ -25,4 +25,4 @@ Some settings may require a public repository
 
 ## Pages
 * Source: ``Deploy from a branch``
-* Branch: ``gh-pages`` Folder: ``/````(root)``
+* Branch: ``gh-pages`` Folder: ``/`` ``(root)``
