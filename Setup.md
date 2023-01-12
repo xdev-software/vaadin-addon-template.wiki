@@ -41,9 +41,9 @@ Some settings may require a public repository
   * ``MAVEN_GPG_PASSPHRASE``
   * ``MAVEN_GPG_PRIVATE_KEY``
 * Required for SonarCloud integration
-  * ``SONAR_TOKEN``
+  * ``SONAR_TOKEN`` - The token belongs to https://github.com/xdev-gh-bot
 * Required for updates from the template
-  * ``UPDATE_FROM_TEMPLATE_PAT``
+  * ``UPDATE_FROM_TEMPLATE_PAT`` - The PAT belongs to https://github.com/xdev-gh-bot
 
 ### GitHub apps
 * Install SonarCloud (required for SonarCloud integration)
