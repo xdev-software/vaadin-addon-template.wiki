@@ -49,6 +49,10 @@ Some settings may require a public repository
 * Install SonarCloud (required for SonarCloud integration)
 
 ## Integrate SonarCloud
+* Create a new project on SonarCloud and name it exactly like the created repo name
+  * Setup "New code" by using "Number of days"=30
+* To check if SonarCloud is working go to the GitHub actions Tab and execute the ``Sonar`` workflow manually
+* Check the results and possibly fix them
 
 ## Add the Component on Vaadin Directory
 * Log into Vaadin Directory with our company account
