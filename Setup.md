@@ -32,7 +32,7 @@ Some settings may require a public repository
 
 ### Actions
 * Workflow permissions: "Read repository contents permission"
-* Disable "Allow GitHub Actions to create and approve pull requests"
+* Enable "Allow GitHub Actions to create and approve pull requests"
 
 ### Pages
 * Source: ``Deploy from a branch``
