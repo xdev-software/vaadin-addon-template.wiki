@@ -5,6 +5,7 @@
 4. The newly created GitHub repo should now contain the contents of this template, you can remove the temporary fodler now
 
 # Repository Settings
+Some settings may require a public repository
 
 ## General
 * Disable wikis (they are not used by us because the lack versioning and accessibility)
@@ -21,3 +22,7 @@
   * ``develop`` (Development-Branch)
   * ``master`` ("Current Release"-Branch)
   * ``gh-pages`` (Online Hosted Documentation)
+
+## Pages
+* Source: ``Deploy from a branch``
+* Branch: ``gh-pages`` Folder: ``/````(root)``
