@@ -34,7 +34,7 @@ Some settings may require a public repository
 * Source: ``Deploy from a branch``
 * Branch: ``gh-pages`` Folder: ``/`` ``(root)``
 
-## Code security and analysis
+### Code security and analysis
 * Enable "Private vulnerability reporting"
 * Enable "Dependabot alerts"
 * Enable "Dependabot security updates"
