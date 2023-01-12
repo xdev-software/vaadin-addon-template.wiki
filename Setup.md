@@ -34,6 +34,12 @@ Some settings may require a public repository
 * Source: ``Deploy from a branch``
 * Branch: ``gh-pages`` Folder: ``/`` ``(root)``
 
+## Code security and analysis
+* Enable "Private vulnerability reporting"
+* Enable "Dependabot alerts"
+* Enable "Dependabot security updates"
+* Enable "Secret scanning"
+
 ### Secrets
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
