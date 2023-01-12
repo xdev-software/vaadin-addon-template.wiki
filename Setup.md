@@ -30,6 +30,10 @@ Some settings may require a public repository
   * ``master`` ("Current Release"-Branch)
   * ``gh-pages`` (Online Hosted Documentation)
 
+### Actions
+* Workflow permissions: "Read repository contents permission"
+* Disable "Allow GitHub Actions to create and approve pull requests"
+
 ### Pages
 * Source: ``Deploy from a branch``
 * Branch: ``gh-pages`` Folder: ``/`` ``(root)``
