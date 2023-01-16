@@ -18,19 +18,19 @@ Some settings may require a public repository
 * Disable wikis (they are not used by us because the lack versioning and accessibility)
 * Disable discussions (issues are sufficient)
 * Enable "Automatically delete head branches" (so that there are no "dead"-PR branches)
-* Enable "Limit how many branches and tags can be updated in a single push"
+* Enable "Limit how many branches and tags can be updated in a single push" (Up to 5)
 
 ### Collaborators and teams
 * Add the ``XDEV Vaadin Addons``-Team with role ``Maintain``
 
 ### Branches
 * Default branch: ``develop``
-* Enable branch protection for
+* Create and enable branch protection for
   * ``develop`` (Development-Branch)
   * ``master`` ("Current Release"-Branch)
   * ``gh-pages`` (Online Hosted Documentation)
 
-### Actions
+### Actions - General
 * Workflow permissions: "Read repository contents permission"
 * Enable "Allow GitHub Actions to create and approve pull requests"
 
@@ -44,7 +44,7 @@ Some settings may require a public repository
 * Enable "Dependabot security updates"
 * Enable "Secret scanning"
 
-### Secrets (Actions)
+### Secrets and variables - Actions
 #### Organization Secrets
 <i>These need to be added by an organization administrator</i>
 * Required for releasing to Maven Central
