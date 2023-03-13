@@ -68,9 +68,9 @@ Some settings may require a public repository
 * To check if SonarCloud is working go to the GitHub actions Tab and execute the ``Sonar`` workflow manually
 * Check the results and possibly fix them
 
-## Add the Component on [Vaadin Directory](https://vaadin.com/directory)
+## Add the Component to [Vaadin Directory](https://vaadin.com/directory)
 * Log into Vaadin Directory with our company account
-* Create a new Component (a initial release might be required so you get a zip that can be uploaded)
+* Create a new Component (a initial release might be required to sync the component from Maven Central)
 
 ### Component configuration
 * Description
@@ -81,9 +81,6 @@ Some settings may require a public repository
     <Short component description in one sentence>
     
     [More infos are available on GitHub](https://github.com/xdev-software/vaadin-chip-combobox)
-    
-    ⚠️ Currently no Maven downloads via Vaadin Directory are possible due to [#31](https://github.com/xdev-software/vaadin-chip-combobox/issues/31)<br>
-    Please use [Maven Central](https://mvnrepository.com/artifact/com.xdev-software/<TODO>) directly.
     
     If you found a bug, want to suggest an improvement or have a question please open an issue at GitHub.
     ```
