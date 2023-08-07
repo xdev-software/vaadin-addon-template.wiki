@@ -1,72 +1,9 @@
 If you want to use this template do the following:
 
-## Initialize Git
-⚠️ Do not use the "Create a new repository"-Button of the GitHub UI. It will create a new repo with a unrelated history which will cause merge problems when syncing/updating with upstream.
-1. Clone the addon-template repository locally into a new (temporary) folder
-2. Create a new (empty - with no content) GitHub repository
-3. Change the origin of the cloned repo so that points to the newly created empty GitHub repo ([this](https://stackoverflow.com/questions/2432764/how-do-i-change-the-uri-url-for-a-remote-git-repository) might be helpful)
-4. The newly created GitHub repo should now contain the contents of this template, you can remove the temporary fodler now
-
-## Fill in the template
-* Replace ``vaadin-addon-template`` with the repository name
-* Replace the placeholder images
-* Check the Readme
-
-## Repository Settings
-Some settings may require a public repository
-
-### General
-* Disable wikis (they are not used by us because the lack versioning and accessibility)
-* Disable discussions (issues are sufficient)
-* Disable projects (we have a "super"-project that already takes care of that - we don't need a separate project per repo)
-* Enable "Automatically delete head branches" (so that there are no "dead"-PR branches)
-* Enable "Limit how many branches and tags can be updated in a single push" (Up to 5)
+All points are already described in the [Setup-Guide of standard-maven-template](https://github.com/xdev-software/standard-maven-template/wiki/Setup), however here are some differences for Vaadin:
 
 ### Collaborators and teams
 * Add the ``XDEV Vaadin Addons``-Team with role ``Maintain``
-
-### Branches
-* Default branch: ``develop``
-* Create and enable branch protection for
-  * ``develop`` (Development-Branch)
-  * ``master`` ("Current Release"-Branch)
-
-### Actions - General
-* Workflow permissions: "Read repository contents permission"
-* Enable "Allow GitHub Actions to create and approve pull requests"
-
-### Pages
-* Source: ``Deploy from a branch``
-* Branch: ``gh-pages`` Folder: ``/`` ``(root)``
-
-### Code security and analysis
-* Enable "Private vulnerability reporting"
-* Enable "Dependabot alerts"
-* Enable "Dependabot security updates"
-* Enable "Secret scanning"
-
-### Secrets and variables - Actions
-#### Organization Secrets
-<i>These need to be added by an organization administrator</i>
-* Required for releasing to Maven Central
-  * ``MAVEN_CENTRAL_TOKEN``
-  * ``MAVEN_CENTRAL_USERNAME``
-  * ``MAVEN_GPG_PASSPHRASE``
-  * ``MAVEN_GPG_PRIVATE_KEY``
-* Required for SonarCloud integration
-  * ``SONAR_TOKEN`` - The token belongs to https://github.com/xdev-gh-bot
-* Required for updates from the template
-  * ``UPDATE_FROM_TEMPLATE_PAT`` - The PAT belongs to https://github.com/xdev-gh-bot
-
-### GitHub apps
-* Install SonarCloud (required for SonarCloud integration)
-
-## Integrate SonarCloud
-* Create a new project in [our SonarCloud organisation](https://sonarcloud.io/organizations/xdev-software) and name it exactly like the created repo name
-  * Setup "New code" by using "Number of days"=30
-* Disable "Automatic Analysis" in "Administration/Analysis method"
-* To check if SonarCloud is working go to the GitHub actions Tab and execute the ``Sonar`` workflow manually
-* Check the results and possibly fix them
 
 ## Add the Component to [Vaadin Directory](https://vaadin.com/directory)
 * Log into Vaadin Directory with our company account
@@ -108,18 +45,3 @@ Some settings may require a public repository
     * Safari behaves like Internet Explorer for Apple devices and can also be ignored
 
 Important: Do not forget to click onto "Save" (small green button on the top right)
-
-## Repository Details
-Change the Repository Details/About
-* Add a description
-* Add a link (website) to the component on Vaadin Directory
-* Add some Topics/Labels, e.g. ``vaadin``, ``vaadin-addon``, ...
-* Disable ``Packages`` (since we deploy directly to Maven Central)
-
-
-## Keeping up to date with the template
-Once in a week a GitHub action is executed that tries to sync the changes from the template.
-
-If changes are found a PR is created.
-
-Check the PR changes from time to time and merge them into the develop.
