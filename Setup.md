@@ -3,7 +3,7 @@ If you want to use this template do the following:
 All points are already described in the [Setup-Guide of standard-maven-template](https://github.com/xdev-software/standard-maven-template/wiki/Setup), however here are some differences for Vaadin:
 
 ### Collaborators and teams
-* Add the ``XDEV Vaadin Addons``-Team with role ``Maintain``
+* Add the ``XDEV Vaadin Addons``-Team with role ``Admin``
 
 ## Add the Component to [Vaadin Directory](https://vaadin.com/directory)
 * Log into Vaadin Directory with our company account
